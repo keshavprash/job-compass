@@ -1,0 +1,55 @@
+{
+  "slug": "job-compass",
+  "title": "Job Compass",
+  "desc": "Track applications, interviews, and follow-up dates.",
+  "color": "#3557a4",
+  "fields": [
+    [
+      "company",
+      "Company",
+      "text",
+      1
+    ],
+    [
+      "role",
+      "Role",
+      "text",
+      1
+    ],
+    [
+      "stage",
+      "Stage",
+      "select:Applied|Interview|Offer|Rejected",
+      1
+    ],
+    [
+      "salary",
+      "Expected salary",
+      "number",
+      0
+    ],
+    [
+      "follow_up",
+      "Follow-up date",
+      "date",
+      0
+    ]
+  ],
+  "metrics": [
+    [
+      "Applications",
+      "count",
+      ""
+    ],
+    [
+      "Interviewing",
+      "equals",
+      "stage:Interview"
+    ],
+    [
+      "Follow-ups due",
+      "due",
+      "follow_up"
+    ]
+  ]
+}
